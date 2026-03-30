@@ -1,0 +1,354 @@
+{
+  "orders": [
+    {
+      "orderId": "Backend #101",
+      "orderType": 0,
+      "zone": "輕食區",
+      "items": [
+        {
+          "productName": "Ribeye Steak (12oz)",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 18
+        },
+        {
+          "productName": "Classic Cheeseburger",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Philly Cheesesteak",
+          "modifiers": "Medium Rare",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Grilled Salmon Filet",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 12
+        },
+        {
+          "productName": "Spicy Fried Shrimp",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Sirloin Steak (8oz)",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 15
+        }
+      ]
+    },
+    {
+      "orderId": "Backend #102",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Grilled Salmon Filet",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 12
+        },
+        {
+          "productName": "Spicy Fried Shrimp",
+          "modifiers": "Extra Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #001",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Club Sandwich",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 7
+        },
+        {
+          "productName": "Mushroom Swiss Burger",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 10
+        },
+        {
+          "productName": "Grilled Salmon Filet",
+          "modifiers": "Medium Rare",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 12
+        },
+        {
+          "productName": "Chicken Quesadilla",
+          "modifiers": "No Pickles",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Philly Cheesesteak",
+          "modifiers": "No Onion",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Mozzarella Sticks",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 6
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #002",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Fish and Chips",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 10
+        },
+        {
+          "productName": "Ribeye Steak (12oz)",
+          "modifiers": "Medium Rare",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 18
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #003",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Crispy Calamari",
+          "modifiers": "No Pickles",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 7
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #004",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Philly Cheesesteak",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Bacon BBQ Burger",
+          "modifiers": "No Onion",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 10
+        },
+        {
+          "productName": "Chicken Quesadilla",
+          "modifiers": "No Pickles",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Ribeye Steak (12oz)",
+          "modifiers": "Extra Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 18
+        },
+        {
+          "productName": "Mozzarella Sticks",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 6
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #005",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Grilled Salmon Filet",
+          "modifiers": "No Onion",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 12
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #006",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Grilled Salmon Filet",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 12
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #003",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Philly Cheesesteak",
+          "modifiers": "No Pickles",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Chicken Quesadilla",
+          "modifiers": "No Pickles",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Crispy Calamari",
+          "modifiers": "Extra Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 7
+        },
+        {
+          "productName": "BBQ Pork Ribs (Half)",
+          "modifiers": "No Onion",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 15
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #004",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Sirloin Steak (8oz)",
+          "modifiers": "Medium Rare",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 15
+        },
+        {
+          "productName": "BBQ Pork Ribs (Half)",
+          "modifiers": "No Onion",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 15
+        },
+        {
+          "productName": "Club Sandwich",
+          "modifiers": "Extra Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 7
+        },
+        {
+          "productName": "Grilled Salmon Filet",
+          "modifiers": "No Pickles",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 12
+        },
+        {
+          "productName": "French Dip Sandwich",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Spicy Fried Shrimp",
+          "modifiers": "Extra Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #005",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Fish and Chips",
+          "modifiers": "Medium Rare",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 10
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #006",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Sirloin Steak (8oz)",
+          "modifiers": "Extra Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 15
+        },
+        {
+          "productName": "Fried Chicken Tenders",
+          "modifiers": "Extra Sauce",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 8
+        },
+        {
+          "productName": "Fish and Chips",
+          "modifiers": "Medium Rare",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 10
+        }
+      ]
+    }
+  ]
+}

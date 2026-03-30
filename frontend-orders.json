@@ -1,0 +1,396 @@
+{
+  "orders": [
+    {
+      "orderId": "Dine-in #001",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Cold Brew Coffee",
+          "modifiers": "Black",
+          "itemStatus": 0,
+          "quantity": 2,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Quinoa Bowl",
+          "modifiers": "Vegan",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Greek Salad",
+          "modifiers": "No Olives",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        },
+        {
+          "productName": "Smoked Salmon Bagel",
+          "modifiers": "Gluten-Free Bagel",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #002",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Caesar Salad",
+          "modifiers": "Dressing on Side",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        },
+        {
+          "productName": "Caramel Macchiato",
+          "modifiers": "Less Syrup",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #001",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Cold Brew Coffee",
+          "modifiers": "Black",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Chicken Waldorf Salad",
+          "modifiers": "[PEANUT ALLERGY]",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Veggie Wrap",
+          "modifiers": "Hummus Base",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #003",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Ham & Cheese Croissant",
+          "modifiers": "Double Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #004",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Quinoa Bowl",
+          "modifiers": "Vegan",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Matcha Green Tea Latte",
+          "modifiers": "Soy Milk",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Ham & Cheese Croissant",
+          "modifiers": "Double Cheese",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Greek Yogurt Parfait",
+          "modifiers": "Extra Granola",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #002",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Quinoa Bowl",
+          "modifiers": "Vegan",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Caesar Salad",
+          "modifiers": "Dressing on Side",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        },
+        {
+          "productName": "Earl Grey Tea",
+          "modifiers": "Add Honey",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Greek Salad",
+          "modifiers": "No Olives",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #003",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Chocolate Croissant",
+          "modifiers": "Toasted",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Caramel Macchiato",
+          "modifiers": "Less Syrup",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Chicken Waldorf Salad",
+          "modifiers": "[PEANUT ALLERGY]",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Tuna Melt Panini",
+          "modifiers": "No Celery",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 6
+        },
+        {
+          "productName": "Fruit Salad Bowl",
+          "modifiers": "No Melon",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #004",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Cold Brew Coffee",
+          "modifiers": "Black",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Hot Americano",
+          "modifiers": "Oat Milk, No Ice",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Turkey Pesto Panini",
+          "modifiers": "Extra Pressed",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 6
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #005",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Iced Caffe Latte",
+          "modifiers": "",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Matcha Green Tea Latte",
+          "modifiers": "Soy Milk",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Quinoa Bowl",
+          "modifiers": "Vegan",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Greek Yogurt Parfait",
+          "modifiers": "Extra Granola",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Caramel Macchiato",
+          "modifiers": "Less Syrup",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        }
+      ]
+    },
+    {
+      "orderId": "Takeout #006",
+      "orderType": 1,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Chicken Waldorf Salad",
+          "modifiers": "[PEANUT ALLERGY]",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Quinoa Bowl",
+          "modifiers": "Vegan",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Earl Grey Tea",
+          "modifiers": "Add Honey",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Hot Americano",
+          "modifiers": "Oat Milk, No Ice",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #005",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Caesar Salad",
+          "modifiers": "Dressing on Side",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        },
+        {
+          "productName": "Quinoa Bowl",
+          "modifiers": "Vegan",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Greek Salad",
+          "modifiers": "No Olives",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        }
+      ]
+    },
+    {
+      "orderId": "Dine-in #006",
+      "orderType": 0,
+      "zone": "Normal",
+      "items": [
+        {
+          "productName": "Earl Grey Tea",
+          "modifiers": "Add Honey",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        },
+        {
+          "productName": "Greek Salad",
+          "modifiers": "No Olives",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 4
+        },
+        {
+          "productName": "Chicken Waldorf Salad",
+          "modifiers": "[PEANUT ALLERGY]",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 5
+        },
+        {
+          "productName": "Tuna Melt Panini",
+          "modifiers": "No Celery",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 6
+        },
+        {
+          "productName": "Hot Americano",
+          "modifiers": "Oat Milk, No Ice",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 2
+        },
+        {
+          "productName": "Fruit Salad Bowl",
+          "modifiers": "No Melon",
+          "itemStatus": 0,
+          "quantity": 1,
+          "suggestedTime": 3
+        }
+      ]
+    }
+  ]
+}

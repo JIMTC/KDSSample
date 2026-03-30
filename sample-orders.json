@@ -1,0 +1,85 @@
+{
+  "orders": [
+    {
+      "orderId": "Takeout #001",
+      "orderType": 1,
+      "items": [
+        { "productName": "Cheeseburger", "modifiers": "[GLUTEN-FREE]", "itemStatus": 0 },
+        { "productName": "Fries", "modifiers": "", "itemStatus": 0 },
+        { "productName": "Cola", "modifiers": "No Ice", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Dine-in #003",
+      "orderType": 0,
+      "items": [
+        { "productName": "Ham Salad", "modifiers": "[PEANUTS ALLERGY]", "itemStatus": 0 },
+        { "productName": "Soup", "modifiers": "Extra Hot", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Takeout #007",
+      "orderType": 1,
+      "items": [
+        { "productName": "Chicken Wrap", "modifiers": "No Onion", "itemStatus": 0 },
+        { "productName": "Orange Juice", "modifiers": "", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Dine-in #009",
+      "orderType": 0,
+      "items": [
+        { "productName": "Pasta", "modifiers": "Extra Cheese", "itemStatus": 0 },
+        { "productName": "Lemon Tea", "modifiers": "", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Takeout #011",
+      "orderType": 1,
+      "items": [
+        { "productName": "Fish Burger", "modifiers": "No Pickles", "itemStatus": 0 },
+        { "productName": "Salad", "modifiers": "[PEANUTS ALLERGY]", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Dine-in #014",
+      "orderType": 0,
+      "items": [
+        { "productName": "Mushroom Risotto", "modifiers": "No Garlic", "itemStatus": 0 },
+        { "productName": "Sparkling Water", "modifiers": "", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Takeout #016",
+      "orderType": 1,
+      "items": [
+        { "productName": "Beef Bowl", "modifiers": "Extra Sauce", "itemStatus": 0 },
+        { "productName": "Green Tea", "modifiers": "No Sugar", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Dine-in #018",
+      "orderType": 0,
+      "items": [
+        { "productName": "Grilled Salmon", "modifiers": "[GLUTEN-FREE]", "itemStatus": 0 },
+        { "productName": "Mashed Potato", "modifiers": "", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Takeout #020",
+      "orderType": 1,
+      "items": [
+        { "productName": "Veggie Sandwich", "modifiers": "No Mayo", "itemStatus": 0 },
+        { "productName": "Apple Juice", "modifiers": "", "itemStatus": 0 }
+      ]
+    },
+    {
+      "orderId": "Dine-in #022",
+      "orderType": 0,
+      "items": [
+        { "productName": "Chicken Steak", "modifiers": "Medium Rare", "itemStatus": 0 },
+        { "productName": "Caesar Salad", "modifiers": "No Croutons", "itemStatus": 0 }
+      ]
+    }
+  ]
+}
